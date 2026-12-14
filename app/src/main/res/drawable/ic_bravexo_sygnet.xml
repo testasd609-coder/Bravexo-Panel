@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+
+    <group
+        android:translateX="4"
+        android:translateY="4">
+
+        <!-- Descending split arm (glacial ice-silver for dark backgrounds) -->
+        <path
+            android:pathData="M6,6 L11.4,11.4 M20.6,20.6 L26,26"
+            android:strokeColor="#B8DFF7"
+            android:strokeWidth="3.9"
+            android:strokeLineCap="round" />
+
+        <!-- Rising unbroken sapphire -> glacial cyan diagonal -->
+        <path
+            android:pathData="M6,26 L26,6"
+            android:strokeWidth="4.2"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="5"
+                    android:startY="27"
+                    android:endX="27"
+                    android:endY="5">
+                    <item android:offset="0.0" android:color="#FF2563EB" />
+                    <item android:offset="0.40" android:color="#FF3B82F6" />
+                    <item android:offset="0.76" android:color="#FF38BDF8" />
+                    <item android:offset="1.0" android:color="#FFE0F2FE" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Subtle optical crystal highlight filament -->
+        <path
+            android:pathData="M7.2,24.8 L25.2,6.8"
+            android:strokeWidth="1.35"
+            android:strokeLineCap="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="6"
+                    android:startY="26"
+                    android:endX="26"
+                    android:endY="6">
+                    <item android:offset="0.0" android:color="#2938BDF8" />
+                    <item android:offset="0.52" android:color="#94BAE6FD" />
+                    <item android:offset="1.0" android:color="#E6FFFFFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Optical crystal-glass apex halo -->
+        <path
+            android:pathData="M26,2.1 A3.9,3.9 0 1,0 26,9.9 A3.9,3.9 0 1,0 26,2.1 Z"
+            android:fillColor="#4038BDF8"
+            android:strokeColor="#9E7DD3FC"
+            android:strokeWidth="0.6" />
+
+        <!-- Apex radiant orb -->
+        <path
+            android:pathData="M26,3.85 A2.15,2.15 0 1,0 26,8.15 A2.15,2.15 0 1,0 26,3.85 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="radial"
+                    android:centerX="25.355"
+                    android:centerY="5.226"
+                    android:gradientRadius="2.924">
+                    <item android:offset="0.0" android:color="#FAFFFFFF" />
+                    <item android:offset="0.44" android:color="#FA7DD3FC" />
+                    <item android:offset="0.76" android:color="#F238BDF8" />
+                    <item android:offset="1.0" android:color="#F22563EB" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- 4-point white glint star -->
+        <path
+            android:pathData="M26,3.55 L26.58,5.42 L28.45,6 L26.58,6.58 L26,8.45 L25.42,6.58 L23.55,6 L25.42,5.42 Z"
+            android:fillColor="#F5FFFFFF" />
+    </group>
+</vector>

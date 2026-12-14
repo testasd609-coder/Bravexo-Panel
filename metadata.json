@@ -1,0 +1,6 @@
+{
+  "name": "Bravexo Panel",
+  "description": "Oficjalna aplikacja Panel Klienta Bravexo zsynchronizowana z bravexo.pl — logowanie, monitoring SEO/Ads oraz formularz Zapytania biznesowego.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

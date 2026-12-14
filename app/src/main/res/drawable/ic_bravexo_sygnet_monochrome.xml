@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+
+    <group
+        android:translateX="4"
+        android:translateY="4">
+
+        <!-- Descending split arm -->
+        <path
+            android:pathData="M6,6 L11.4,11.4 M20.6,20.6 L26,26"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="3.9"
+            android:strokeLineCap="round" />
+
+        <!-- Rising unbroken diagonal -->
+        <path
+            android:pathData="M6,26 L26,6"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="4.2"
+            android:strokeLineCap="round" />
+
+        <!-- Apex star orb -->
+        <path
+            android:pathData="M26,3.55 L26.58,5.42 L28.45,6 L26.58,6.58 L26,8.45 L25.42,6.58 L23.55,6 L25.42,5.42 Z"
+            android:fillColor="#FFFFFFFF" />
+    </group>
+</vector>

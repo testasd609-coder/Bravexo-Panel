@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bravexo Panel</string>
+    <string name="cd_bravexo_logo">Bravexo Logo</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+</resources>
